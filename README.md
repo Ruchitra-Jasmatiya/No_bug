@@ -15,7 +15,7 @@
 
 [Quick start](#-quick-start) · [How it works](#-how-it-works) · [What gets tested](#-what-gets-tested) · [Admin panel](#-admin-panel) · [WhatsApp sign-up](#-whatsapp-sign-up) · [Deploy](#-deploying)
 
-</div>
+</div>  
 
 ---
 
