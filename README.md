@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/hero.svg" alt="NO BUGS ALLOWED: an animated test run" width="100%"/>
+<img src="docs/assets/hero.svg" alt="NO BUGS ALLOWED: an animated test run" width="100%"/> 
    
 <br/>
 
