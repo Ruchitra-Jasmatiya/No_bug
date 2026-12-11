@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="docs/assets/hero.svg" alt="NO BUGS ALLOWED: an animated test run" width="100%"/>
-
+   
 <br/>
 
 ![Node](https://img.shields.io/badge/Node-22%2B-2549c9?style=for-the-badge&logo=node.js&logoColor=white)
