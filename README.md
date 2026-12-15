@@ -16,8 +16,6 @@
 
 </div>  
 
-
-
 ## Why this exists
 
 Most "website checkers" return a score and a vague list. **NO BUGS ALLOWED** works like a QA engineer: a real Chrome browser opens
