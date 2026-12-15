@@ -18,6 +18,7 @@
 
 ## Why this exists
 
+   
 Most "website checkers" return a score and a vague list. **NO BUGS ALLOWED** works like a QA engineer: a real Chrome browser opens
 your site, every check records what it saw (page, element, status code, console line), and the report says exactly **which test ran,
 on which page, whether it passed, what failed, why, and how to fix it**. Its assistant, **BUGSY**, explains any finding in plain language.
