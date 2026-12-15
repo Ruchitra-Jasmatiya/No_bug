@@ -3,7 +3,6 @@
 <img src="docs/assets/hero.svg" alt="NO BUGS ALLOWED: an animated test run" width="100%"/> 
    
 <br/>
-     
 ![Node](https://img.shields.io/badge/Node-22%2B-2549c9?style=for-the-badge&logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-2549c9?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-2549c9?style=for-the-badge&logo=react&logoColor=white)
